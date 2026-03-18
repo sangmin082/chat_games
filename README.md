@@ -14,5 +14,10 @@
 
 **실행 방법:**
 ```bash
+# 클래식 텍스트 RPG (번호 선택 방식)
 python3 text_rpg/game.py
+
+# Claude GM 채팅 RPG (자연어 대화 방식)
+export ANTHROPIC_API_KEY='your-api-key'
+python3 text_rpg/chat_rpg.py
 ```
